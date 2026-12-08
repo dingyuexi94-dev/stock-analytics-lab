@@ -2,11 +2,11 @@
 
 # Beyond the Market
 
-**Live Demo:** [Streamlit Community Cloud deployment instructions](#deploy-to-streamlit-community-cloud) · live URL pending.
+**Live Demo:** [GitHub Pages browser edition](docs/WEB.md) · Pages URL pending publication. [Streamlit Community Cloud edition](#deploy-to-streamlit-community-cloud) · live URL pending.
 
 **Stock & Portfolio Analytics Lab** is a local Streamlit workspace for understanding what prices, portfolio constraints, and financial assumptions imply. It combines day-by-day strategy replay, mathematical optimization, valuation sensitivity, and realized risk review.
 
-This project integrates concepts from financial mathematics, computational finance, portfolio optimization, and investment analysis. It applies return measurement, discounted cash flow valuation, constrained asset allocation, and quantitative risk assessment within an interactive analytical framework. All implementations, illustrative datasets, visualizations, and tests were independently developed. The project does not reproduce historical course results or include proprietary datasets, course materials, or personal investment records.
+The project draws on learning from **FIN 3370**, **FIN 3390**, and **FIN 4300 Investment**, including returns and discounting, financial programming and constrained allocation, and investment analysis. The implementation, fixtures, figures, and tests are independent work. The app does not reproduce or verify historical course results and includes no proprietary datasets, course files, or account records.
 
 ## Workflow
 
@@ -40,6 +40,12 @@ The default landing view opens the labeled original mathematical example. Switch
 A signal uses data through its decision close and executes at the **next listed close**. The trade earns no return from the interval that ends at execution. Holding weights drift between trades, and transaction fees are applied to actual risky notional. The benchmark enters at the same first execution close and then holds.
 
 The optimizer uses one common daily panel, annualized arithmetic means and annualized sample covariance. The seeded portfolio cloud samples feasible long-only allocations. Hover over a point to inspect asset weights, annualized arithmetic mean, annualized volatility, and Sharpe. The efficient frontier solves minimum variance independently at each target return. A shared estimation-window table compares Equal Weight, Minimum Variance, Maximum Sharpe, and Maximum Sortino. Signed per-asset contributions sum to portfolio volatility. Figures generated in illustrative mode carry an **Illustrative Example** label. Sharpe uses daily excess over the geometrically converted risk-free rate. Sortino uses all observations in its daily downside-deviation denominator. See the [data specification](DATA_SPEC.md) and [methodology](docs/methodology.md) for formulas, validation details and solver limitations.
+
+## Browser edition on GitHub Pages
+
+The independent static app in `docs/` starts with the original **Illustrative Example** and accepts private, local CSV input. All four modules run in the browser, with bounded optimization and replay on a Web Worker. It uses vendored Plotly.js and needs no Streamlit server, market feed or API key. The Python application remains a separate runnable edition.
+
+In **Settings → Pages**, choose **Deploy from a branch** and the **/docs** folder on your publishing branch. After GitHub reports a successful deployment, replace the Pages placeholder at the top with the verified URL. See the [browser edition guide](docs/WEB.md) for local preview, numeric parity tests and nested-path browser tests.
 
 ## Run locally
 

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beyond the Market, a browser-based research and teaching workspace for stock and portfolio analytics.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data: blob:; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Beyond the Market · Stock &amp; Portfolio Analytics Lab</title>
+  <link rel="icon" href="./assets/banner.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./web/styles.css">
+  <script defer src="./vendor/plotly.min.js"></script>
+  <script type="module" src="./web/app.js"></script>
+</head>
+<body>
+  <a href="#workspace" class="skip">Skip to workspace</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Data and rate settings">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">↗</span><span>Beyond the Market</span></div>
+      <details id="workspace-controls" open>
+        <summary>Data workspace</summary>
+        <form id="data-form">
+          <label for="source">Data source</label>
+          <select id="source"><option value="example">Illustrative Example</option><option value="upload">Upload CSV</option></select>
+          <p id="source-note">Original mathematical inputs for research and teaching. No quoted securities or historical returns.</p>
+          <div id="upload-fields" hidden>
+            <label for="prices-file">Prices CSV</label><input id="prices-file" type="file" accept=".csv,text/csv">
+            <label for="calendar-file">Session calendar CSV</label><input id="calendar-file" type="file" accept=".csv,text/csv">
+            <button type="submit" class="primary">Validate files</button>
+            <p>Files are read in this tab. Nothing is uploaded.</p>
+          </div>
+        </form>
+        <p id="data-status" role="status"></p>
+        <label for="benchmark">Benchmark ticker</label><select id="benchmark"></select>
+        <h2>Annual rate assumptions</h2>
+        <label for="rf">Effective risk-free rate (%)</label><input id="rf" type="number" min="-99" max="100" step=".25" value="0">
+        <label for="mar">Effective minimum acceptable return (%)</label><input id="mar" type="number" min="-99" max="100" step=".25" value="0">
+        <p>Converted to daily equivalents using 252 sessions. Cash earns zero in replay.</p>
+      </details>
+      <div class="sidebar-footer">Browser-only edition<br><a href="./methodology.md">Research methodology</a></div>
+    </aside>
+    <main id="workspace" class="workspace" tabindex="-1">
+      <header class="hero"><h1 class="sr-only">Beyond the Market</h1><img width="1200" height="350" src="./assets/banner.svg" alt="Beyond the Market — Stock and Portfolio Analytics Lab"></header>
+      <nav aria-label="Analysis modules" class="tabs">
+        <button type="button" data-view="market">Market Intelligence</button>
+        <button type="button" data-view="portfolio">Portfolio Optimizer</button>
+        <button type="button" data-view="valuation">Valuation Studio</button>
+        <button type="button" data-view="risk">Risk &amp; Performance</button>
+      </nav>
+      <div id="example-note" class="notice">Illustrative Example · Original mathematical inputs; charts do not represent real market performance.</div>
+      <p id="sample-note" class="context"></p>
+      <div id="workspace-error" class="error" role="alert" hidden></div>
+      <section id="module"></section>
+      <footer>Stock &amp; Portfolio Analytics Lab <span>Research and teaching prototype · No investment advice</span></footer>
+    </main>
+  </div>
+</body>
+</html>
