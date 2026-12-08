@@ -6,7 +6,7 @@
 
 **Stock & Portfolio Analytics Lab** is a local Streamlit workspace for understanding what prices, portfolio constraints, and financial assumptions imply. It combines day-by-day strategy replay, mathematical optimization, valuation sensitivity, and realized risk review.
 
-The project draws on learning from **FIN 3370**, **FIN 3390**, and **FIN 4300 Investment**, including returns and discounting, financial programming and constrained allocation, and investment analysis. The implementation, fixtures, figures, and tests are independent work. The app does not reproduce or verify historical course results and includes no proprietary datasets, course files, or account records.
+This project integrates concepts from financial mathematics, computational finance, portfolio optimization, and investment analysis. It applies return measurement, discounted cash flow valuation, constrained asset allocation, and quantitative risk assessment within an interactive analytical framework. All implementations, illustrative datasets, visualizations, and tests were independently developed. The project does not reproduce historical course results or include proprietary datasets, course materials, or personal investment records.
 
 ## Workflow
 
