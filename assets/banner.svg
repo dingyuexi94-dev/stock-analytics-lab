@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond the Market</title>
+  <desc id="desc">Stock and Portfolio Analytics Lab. Abstract cyan and champagne geometry on a navy background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102239"/><stop offset="1" stop-color="#204a60"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2c7a8b"/><stop offset="1" stop-color="#113049" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#8cc4d3" stroke-opacity=".27"/></pattern>
+  </defs>
+  <rect width="1200" height="350" rx="23" fill="url(#bg)"/>
+  <ellipse cx="991" cy="182" rx="232" ry="168" fill="url(#glow)" opacity=".62"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="63" y="79" fill="#E8C994" font-size="17" font-weight="700" letter-spacing="3.5">STOCK &amp; PORTFOLIO ANALYTICS LAB</text>
+    <text x="58" y="175" fill="#F4F7F9" font-size="78" font-weight="700" letter-spacing="-3">Beyond the Market</text>
+    <text x="63" y="224" fill="#C3DDE5" font-size="25">Market data, constrained portfolios and realized risk</text>
+    <path d="M63 261H660" stroke="#98BACB" stroke-opacity=".63"/>
+    <text x="63" y="291" fill="#C3DDE5" font-size="17">An independent research and teaching workspace</text>
+  </g>
+  <rect x="768" y="42" width="361" height="266" rx="16" fill="#112941" fill-opacity=".72" stroke="#5591A3"/>
+  <rect x="790" y="65" width="317" height="222" rx="7" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M808 248h277M814 248V88" stroke="#82AEBB" stroke-opacity=".58"/>
+    <path d="M826 223C872 191 908 136 958 118C992 104 1033 97 1080 97" stroke="#EAC68B" stroke-width="4"/>
+    <path d="M831 230C881 222 911 191 950 179C992 164 1027 161 1080 133" stroke="#8ED4DD" stroke-width="2.5"/>
+    <path d="M854 241C900 232 938 219 982 198C1018 184 1046 187 1081 164" stroke="#5392A3" stroke-width="2"/>
+  </g>
+  <g fill="#A9DCE2"><circle cx="857" cy="217" r="3"/><circle cx="921" cy="192" r="3"/><circle cx="941" cy="171" r="3"/><circle cx="990" cy="159" r="3"/><circle cx="1045" cy="154" r="4"/></g>
+  <path d="m957 110 8 8-8 8-8-8z" fill="#F1D4A6"/>
+</svg>

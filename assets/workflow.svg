@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Financial analysis workflow</title>
+  <desc id="desc">Validate independent prices and session calendar, analyze markets, allocate and value, then replay and review.</desc>
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="#F4F7F9" stroke="#BCCDD6" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#13283E">
+    <text x="36" y="62" font-size="35" font-weight="700">Financial analysis workflow</text>
+    <text x="36" y="94" fill="#456171" font-size="18">Daily close data, explicit assumptions and chronological evaluation</text>
+    <g transform="translate(36 126)">
+      <rect width="263" height="117" rx="12" fill="#15334C"/>
+      <text x="15" y="34" font-size="21" font-weight="700" fill="#F4F7F9">Validate inputs</text>
+      <text x="15" y="65" font-size="15" fill="#BCE1E9">Join UTC-independent session dates</text>
+      <text x="15" y="90" font-size="15" fill="#BCE1E9">Check currency and price basis</text>
+    </g><path d="M303 185h17m-5-5 5 5-5 5" fill="none" stroke="#327E8B" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(324 126)">
+      <rect width="263" height="117" rx="12" fill="#DDEBF0"/>
+      <text x="15" y="34" font-size="21" font-weight="700" fill="#13283E">Analyze markets</text>
+      <text x="15" y="65" font-size="15" fill="#395668">Calculate returns and indicators</text>
+      <text x="15" y="90" font-size="15" fill="#395668">Build a delayed SMA signal</text>
+    </g><path d="M591 185h17m-5-5 5 5-5 5" fill="none" stroke="#327E8B" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(612 126)">
+      <rect width="263" height="117" rx="12" fill="#15334C"/>
+      <text x="15" y="34" font-size="21" font-weight="700" fill="#F4F7F9">Allocate and value</text>
+      <text x="15" y="65" font-size="15" fill="#BCE1E9">Solve a bounded efficient frontier</text>
+      <text x="15" y="90" font-size="15" fill="#BCE1E9">Evaluate valuation assumptions</text>
+    </g><path d="M879 185h17m-5-5 5 5-5 5" fill="none" stroke="#327E8B" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(900 126)">
+      <rect width="263" height="117" rx="12" fill="#DDEBF0"/>
+      <text x="15" y="34" font-size="21" font-weight="700" fill="#13283E">Replay and review</text>
+      <text x="15" y="65" font-size="15" fill="#395668">Execute at the next close</text>
+      <text x="15" y="90" font-size="15" fill="#395668">Inspect costs, losses and stress</text>
+    </g>
+    <path d="M36 268H1164" stroke="#BCCDD6"/>
+    <text x="36" y="295" font-size="16" fill="#456171">The portfolio cloud samples feasible allocations. The frontier is solved independently.</text>
+  </g>
+</svg>
