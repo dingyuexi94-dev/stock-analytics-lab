@@ -2,7 +2,7 @@
 
 # Beyond the Market
 
-**Live Demo:** [GitHub Pages browser edition](docs/WEB.md) · Pages URL pending publication. [Streamlit Community Cloud edition](#deploy-to-streamlit-community-cloud) · live URL pending.
+**Live Demo:** [Launch Beyond the Market](https://dingyuexi94-dev.github.io/stock-analytics-lab/)
 
 **Stock & Portfolio Analytics Lab** is a local Streamlit workspace for understanding what prices, portfolio constraints, and financial assumptions imply. It combines day-by-day strategy replay, mathematical optimization, valuation sensitivity, and realized risk review.
 
