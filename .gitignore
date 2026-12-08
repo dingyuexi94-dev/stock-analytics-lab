@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+playwright-report/
+test-results/
+.streamlit/secrets.toml
+.env*
+*.log
+*.csv
+data/
+exports/
+.DS_Store
+Thumbs.db
